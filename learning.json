@@ -1,0 +1,156 @@
+{
+  "successful_patterns": {
+    "Готика": 1,
+    "Рококо": 1,
+    "Без стиля": 1,
+    "Неоготика": 1,
+    "Древнеяпонская архитектура": 1
+  },
+  "failed_patterns": {
+    "Готика": 1
+  },
+  "style_weights": {
+    "Готика": 0.5,
+    "Рококо": 1.0,
+    "Без стиля": 1.0,
+    "Неоготика": 1.0,
+    "Древнеяпонская архитектура": 1.0
+  },
+  "total_generations": 6,
+  "total_likes": 5,
+  "total_dislikes": 1,
+  "accuracy": 0.8333333333333334,
+  "style_tokens": {
+    "Рококо": {
+      "good": {
+        "architectural photograph of a building": 1,
+        "house": 1,
+        "rococo palace facade": 1,
+        "pastel colors": 1,
+        "delicate stucco": 1,
+        "building only": 1,
+        "facade view": 1,
+        "architecture only": 1,
+        "building exterior only": 1,
+        "no people": 1,
+        "no humans": 1,
+        "no animals": 1,
+        "no cars": 1,
+        "no food": 1,
+        "no interior": 1,
+        "no objects": 1,
+        "no text": 1,
+        "no watermark": 1
+      },
+      "bad": {}
+    },
+    "Готика": {
+      "good": {},
+      "bad": {
+        "architectural photograph of a building": 1,
+        "жилой house soft daylight": 1,
+        "bluish stone": 1,
+        "ruined texture": 1,
+        "entire complete building from ground to roof": 1,
+        "fully reconstructed": 1,
+        "whole facade visible": 1,
+        "restore missing parts": 1,
+        "rebuild ruins into intact building": 1,
+        "gothic cathedral": 1,
+        "pointed arches": 1,
+        "flying buttresses": 1,
+        "tall spires": 1,
+        "building only": 1,
+        "facade view": 1,
+        "architecture only": 1,
+        "building exterior only": 1,
+        "no people": 1,
+        "no humans": 1,
+        "no animals": 1,
+        "no cars": 1,
+        "no food": 1,
+        "no interior": 1,
+        "no objects": 1,
+        "no text": 1,
+        "no watermark": 1
+      }
+    },
+    "Без стиля": {
+      "good": {
+        "architectural photograph of a building": 1,
+        "double exposure portrait": 1,
+        "silhouette of a thoughtful woman filled with a futuristic cityscape at sunset": 1,
+        "skyscrapers and bridges forming her hair": 1,
+        "glowing windows like stars": 1,
+        "cinematic warm orange and deep blue tones": 1,
+        "ultra-detailed": 1,
+        "8k photography": 1,
+        "surreal architectural art": 1,
+        "inspired by dan mountford": 1,
+        "building only": 1,
+        "facade view": 1,
+        "architecture only": 1,
+        "building exterior only": 1,
+        "no people": 1,
+        "no humans": 1,
+        "no animals": 1,
+        "no cars": 1,
+        "no food": 1,
+        "no interior": 1,
+        "no objects": 1,
+        "no text": 1,
+        "no watermark": 1
+      },
+      "bad": {}
+    },
+    "Неоготика": {
+      "good": {
+        "architectural photograph of a building": 1,
+        "house": 1,
+        "gothic revival": 1,
+        "pointed arches": 1,
+        "rose window": 1,
+        "grey stone": 1,
+        "spires": 1,
+        "building only": 1,
+        "facade view": 1,
+        "architecture only": 1,
+        "building exterior only": 1,
+        "no people": 1,
+        "no humans": 1,
+        "no animals": 1,
+        "no cars": 1,
+        "no food": 1,
+        "no interior": 1,
+        "no objects": 1,
+        "no text": 1,
+        "no watermark": 1
+      },
+      "bad": {}
+    },
+    "Древнеяпонская архитектура": {
+      "good": {
+        "architectural photograph of a building": 1,
+        "house": 1,
+        "ancient japanese architecture": 1,
+        "wooden temple": 1,
+        "curved roof": 1,
+        "shoji screens": 1,
+        "building only": 1,
+        "facade view": 1,
+        "architecture only": 1,
+        "building exterior only": 1,
+        "no people": 1,
+        "no humans": 1,
+        "no animals": 1,
+        "no cars": 1,
+        "no food": 1,
+        "no interior": 1,
+        "no objects": 1,
+        "no text": 1,
+        "no watermark": 1
+      },
+      "bad": {}
+    }
+  }
+}
